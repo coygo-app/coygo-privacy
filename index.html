@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Coy Go 弈研 · 隐私政策</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ef;color:#213631;font:16px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main,form{width:min(100% - 32px,760px);margin:32px auto 56px}
+form{padding:22px;border:1px solid #b2cabc;border-radius:16px;background:#fff;margin-bottom:24px}
+form p{font-size:14px;margin:6px 0 14px}label{display:block;font-size:14px;font-weight:600}
+.fields{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px}
+input,button{padding:10px;border-radius:8px;border:1px solid #b6ccc3;width:100%;font:inherit;font-size:16px;color:inherit;background:#fff}
+button{background:#155242;color:#fff;font-weight:650;cursor:pointer;margin-top:14px;border:0}
+button:hover{background:#216850}output{display:block;color:#155242;font-size:14px}
+header{background:#153932;border-radius:18px;padding:32px;color:#fffdf3;position:relative;overflow:hidden}
+.brand{font-size:18px;font-weight:600;letter-spacing:.03em;color:#a4e6cf}
+header span{color:#ecd39d}h1{font-size:clamp(28px,5vw,40px);line-height:1.3;margin:22px 0 8px;font-weight:620}
+header small{display:block;color:#c2dcd4}svg{position:absolute;width:164px;top:-16px;right:-10px}
+article{padding:0 16px}p{margin:8px 0 14px}
+.intro{font-size:18px;margin:28px 0}
+h2{font-size:20px;margin:28px 0 10px;padding-top:22px;border-top:1px solid #d6dfd9;line-height:1.5;break-after:avoid}
+h2 span{font-size:14px;color:#357961;margin-right:14px;font-variant-numeric:tabular-nums}
+a{color:#14634f;text-underline-offset:4px}footer{margin:28px 0 0;padding:20px;background:#e3eee7;border-radius:14px}footer p{margin:3px 0}
+@media(max-width:610px){.fields{grid-template-columns:1fr}main,form{margin-top:16px}header{padding:24px}article{padding:0 5px}svg{width:104px}header small{max-width:100%}}
+@media print{form,svg{display:none}body,header,header small,.brand,header span{background:white;color:#111}header{padding:0 16px}main{width:100%;margin:0}}
+</style></head><body>
+
+<main>
+<header>
+<svg viewBox="0 0 160 160" aria-hidden="true"><path d="M0 40H160M0 80H160M0 120H160M40 0V160M80 0V160M120 0V160" stroke="#548276" stroke-width="1" fill="none"></path><circle cx="80" cy="40" r="19" fill="#081f1d"></circle><circle cx="120" cy="80" r="19" fill="#efe8d7"></circle><circle cx="40" cy="120" r="4" fill="#8cceaf"></circle></svg>
+<div class="brand">Coy <span>Go</span>　弈研</div>
+<h1>隐私政策</h1>
+<small>适用于 iPhone 和 iPad　·　生效日期 <time id="when">2026-12-31</time></small></header>
+<article>
+<p class="intro">使用 Coy Go 的内置引擎下棋、识别棋盘和复盘时，运算在你的设备上完成。无需注册账号，也无需把照片或棋谱上传给开发者。</p>
+<h2><span>01</span>棋局和本机存储</h2>
+<p>为支持继续上局、保存棋谱和复盘，应用会在设备中保存最近一局的进度、你导入或保存的棋谱、分析结果及偏好设置。棋谱可能包含棋手名、文件名和对局信息。应用不内置广告或第三方行为统计工具，不将对局记录用于广告追踪。</p>
+<p>这些记录会保留到被更新、移除或系统清理。重新启动时显示空盘，上局进度仍可从「棋谱」找回。开始另一局并落子、摆子或打开其他棋谱会更新临时进度。你可以在「棋谱」移除已保存的记录，在复盘页单独清除分析记录。</p>
+<h2><span>02</span>相机、照片与文件</h2>
+<p>选择「拍照识棋」时，应用会使用你拍摄或选取的照片，识别棋盘和黑白棋子。应用不另存原图，确认后的局面可以进入本机棋局。拒绝相机或照片访问不会影响手动摆棋。可在系统设置中调整权限。</p>
+<p>导入时由你选择文件。导出 SGF 时，文件将交给你选定的位置或接收应用。分享前请检查棋手姓名等信息。原文件、已导出副本和云盘中的文件需在相应位置自行管理。</p>
+<h2><span>03</span>可选的网络功能</h2>
+<p><b>连接 Mac。</b>选用局域网分析时，应用向你指定的 Mac 发送连接码、局面、手顺、规则和分析参数。应用在本机记住所填的 IP 地址。当前连接使用未加密的 HTTP，请仅在可信的私人网络使用。可切换回本机离线模式，或在系统设置中关闭本地网络权限。</p>
+<p><b>下载模型。</b>主动下载时，设备会访问 media.katagotraining.org，服务提供方可以收到设备的网络 IP 地址、请求的模型路径和连接信息。你可以只用内置模型，或从文件导入。额外模型可在引擎设置中移除。详情请参阅 <a href="https://katagotraining.org/" rel="noreferrer">KataGo 训练网站</a>的隐私说明。</p>
+<p><b>外部服务。</b>打开本政策网页时，托管服务可能收到 IP 地址、访问时间及浏览器信息。使用 iCloud、系统备份、TestFlight 或第三方分享服务时，相关服务按各自的条款处理数据。系统备份可能包含部分应用数据。</p>
+<h2><span>04</span>反馈与数据管理</h2>
+<p>测试期间，Apple 可能通过 TestFlight 向开发者提供测试使用情况、崩溃信息和你主动提交的反馈。使用邮件或 TestFlight 反馈时，请先遮挡截图中的个人信息。开发者仅将收到的反馈、联系方式及诊断信息用于回复、定位问题和改进应用，在处理完成且不再需要时删除其持有的副本，法律另有要求的除外。</p>
+<p>如果希望清除本机应用数据，请先备份需要保留的棋谱，再在系统中选择「删除 App」。这不会删除已分享的文件、其他设备上的副本、备份或已提交的反馈。开发者无法远程读取或删除你本机的离线棋谱。</p>
+<h2><span>05</span>政策更新与联系</h2>
+<p>如功能或数据处理方式有变化，开发者将更新本页和生效日期。如需了解、更正或删除已发送给开发者的信息，或撤回相关授权，可通过下方邮箱联系。请勿发送密码或配对码。</p>
+<footer><p>开发者　<b id="by">Coy Li</b></p><p>联系邮箱　<a id="address" href="mailto:ligood.coy@gmail.com">ligood.coy@gmail.com</a></p></footer>
+</article></main>
+
+
+</body></html>
